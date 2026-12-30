@@ -220,3 +220,5 @@ require (
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	howett.net/plist v1.0.1 // indirect
 )
+
+replace github.com/getkin/kin-openapi v0.140.0 => patch.socket.dev/gopatch/877ea0ea-a1bb-4e48-849f-a235730d8fdb v0.140.0-socketpatch.1
